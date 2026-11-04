@@ -6,55 +6,45 @@
   <title>Fios Aptos em Florianópolis | Dra. Vanessa Viríssimo Maciel</title>
   <meta name="description" content="Referência em Fios Aptos em Florianópolis. Avaliação com a Dra. Vanessa Viríssimo Maciel, dermatologista especialista e certificada em Fios Aptos." />
   <meta name="robots" content="noindex" />
-  <link rel="preload" as="font" type="font/woff2" href="../fontes/fraunces-normal.woff2" crossorigin />
-  <link rel="preload" as="font" type="font/woff2" href="../fontes/inter-normal.woff2" crossorigin />
 
-  <!-- Meta Pixel + Google. Os stubs ficam inline para nenhum evento se perder;
-       os scripts pesados (~300 KB) so entram depois da pagina desenhar. -->
+  <!-- Meta Pixel -->
   <script>
     !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
     n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
-    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[]}(window,document,'script');
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
     fbq('init', '3725674297727276');
     fbq('track', 'PageView');
+  </script>
 
+  <!-- Google Ads + GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18382369093"></script>
+  <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'AW-18382369093');
     gtag('config', 'G-5WZXL7Z48B');
-
-    // Os eventos acima ficam na fila (fbq.queue / dataLayer) e sao enviados
-    // assim que os scripts chegam. Dispara no que vier primeiro: pagina
-    // carregada ou primeira interacao do visitante.
-    (function(){
-      var feito = false;
-      function carregarTags(){
-        if (feito) return; feito = true;
-        ['https://connect.facebook.net/en_US/fbevents.js',
-         'https://www.googletagmanager.com/gtag/js?id=AW-18382369093'
-        ].forEach(function(src){
-          var s = document.createElement('script'); s.async = true; s.src = src;
-          document.head.appendChild(s);
-        });
-      }
-      if (document.readyState === 'complete') carregarTags();
-      else window.addEventListener('load', carregarTags, { once: true });
-      ['pointerdown','keydown','touchstart'].forEach(function(ev){
-        window.addEventListener(ev, carregarTags, { once: true, passive: true });
-      });
-    })();
   </script>
 
+  <script>
+    // Fontes reais depois do load: o texto ja aparece no fallback calibrado
+    // acima, entao a troca nao mexe no layout.
+    addEventListener("load", function () {
+      var st = document.createElement("style");
+      st.textContent = "@font-face{font-family:'Fraunces';font-style:normal;font-weight:400 700;font-display:swap;src:url(../fontes/fraunces-normal.woff2) format('woff2');}@font-face{font-family:'Fraunces';font-style:italic;font-weight:400 700;font-display:swap;src:url(../fontes/fraunces-italic.woff2) format('woff2');}@font-face{font-family:'Inter';font-style:normal;font-weight:400 700;font-display:swap;src:url(../fontes/inter-normal.woff2) format('woff2');}";
+      document.head.appendChild(st);
+    });
+  </script>
   <style>
-    /* Fontes no proprio dominio: sem CSS de terceiro bloqueando a primeira pintura.
-       Sao variaveis, entao um arquivo cobre todos os pesos. */
-    @font-face{font-family:'Fraunces';font-style:normal;font-weight:400 700;font-display:swap;
-      src:url(../fontes/fraunces-normal.woff2) format('woff2');}
-    @font-face{font-family:'Fraunces';font-style:italic;font-weight:400 700;font-display:swap;
-      src:url(../fontes/fraunces-italic.woff2) format('woff2');}
-    @font-face{font-family:'Inter';font-style:normal;font-weight:400 700;font-display:swap;
-      src:url(../fontes/inter-normal.woff2) format('woff2');}
+    /* Fallback com metricas calibradas, medidas no tamanho real de renderizacao:
+       forca largura, ascent e descent pra bater com a fonte real. Quando ela chega,
+       o texto nao re-quebra e nada abaixo se desloca. */
+    @font-face{font-family:'Fraunces-fb';src:local('Georgia'),local('Times New Roman'),local('Noto Serif');
+      size-adjust:102.96%;ascent-override:94.5%;descent-override:23.62%;line-gap-override:0%;}
+    @font-face{font-family:'Inter-fb';src:local('Arial'),local('Helvetica'),local('Roboto');
+      size-adjust:105.78%;ascent-override:88.97%;descent-override:22.24%;line-gap-override:0%;}
 
     /*
       Variante B de ../fios-aptos/index.html - MESMA mecânica (pop-up,
@@ -76,8 +66,8 @@
       --charcoal:   #2B211B;
       --ink:        #1A1310;
       --mid:        #7C6A5C;
-      --ff-display: 'Fraunces', Georgia, serif;
-      --ff-body:    'Inter', system-ui, sans-serif;
+      --ff-display: 'Fraunces', 'Fraunces-fb', Georgia, serif;
+      --ff-body:    'Inter', 'Inter-fb', Arial, sans-serif;
       --max:        1100px;
       --radius:     18px;
     }

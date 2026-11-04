@@ -5,58 +5,34 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Dermatologista em Florianópolis | Dra. Vanessa Viríssimo Maciel</title>
   <meta name="description" content="Dermatologista em Florianópolis. Dra. Vanessa Viríssimo Maciel — rejuvenescimento facial, tratamento de flacidez, manchas e pele com tecnologias avançadas e atendimento humanizado." />
-  <link rel="preload" as="font" type="font/woff2" href="fontes/fraunces-normal.woff2" crossorigin />
-  <link rel="preload" as="font" type="font/woff2" href="fontes/inter-normal.woff2" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="preload" as="image" href="fotos/hero.webp" media="(max-width: 900px)" fetchpriority="high" />
   <link rel="preload" as="image" href="fotos/hero-wide.webp" media="(min-width: 901px)" fetchpriority="high" />
 
-  <!-- Meta Pixel + Google. Os stubs ficam inline para nenhum evento se perder;
-       os scripts pesados (~300 KB) so entram depois da pagina desenhar. -->
+  <!-- Meta Pixel -->
   <script>
     !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
     n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
-    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[]}(window,document,'script');
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
     fbq('init', '3725674297727276');
     fbq('track', 'PageView');
+  </script>
 
+  <!-- Google Ads + GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18382369093"></script>
+  <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'AW-18382369093');
     gtag('config', 'G-5WZXL7Z48B');
-
-    // Os eventos acima ficam na fila (fbq.queue / dataLayer) e sao enviados
-    // assim que os scripts chegam. Dispara no que vier primeiro: pagina
-    // carregada ou primeira interacao do visitante.
-    (function(){
-      var feito = false;
-      function carregarTags(){
-        if (feito) return; feito = true;
-        ['https://connect.facebook.net/en_US/fbevents.js',
-         'https://www.googletagmanager.com/gtag/js?id=AW-18382369093'
-        ].forEach(function(src){
-          var s = document.createElement('script'); s.async = true; s.src = src;
-          document.head.appendChild(s);
-        });
-      }
-      if (document.readyState === 'complete') carregarTags();
-      else window.addEventListener('load', carregarTags, { once: true });
-      ['pointerdown','keydown','touchstart'].forEach(function(ev){
-        window.addEventListener(ev, carregarTags, { once: true, passive: true });
-      });
-    })();
   </script>
 
   <style>
-    /* Fontes no proprio dominio: sem CSS de terceiro bloqueando a primeira pintura.
-       Sao variaveis, entao um arquivo cobre todos os pesos. */
-    @font-face{font-family:'Fraunces';font-style:normal;font-weight:400 700;font-display:swap;
-      src:url(fontes/fraunces-normal.woff2) format('woff2');}
-    @font-face{font-family:'Fraunces';font-style:italic;font-weight:400 700;font-display:swap;
-      src:url(fontes/fraunces-italic.woff2) format('woff2');}
-    @font-face{font-family:'Inter';font-style:normal;font-weight:400 700;font-display:swap;
-      src:url(fontes/inter-normal.woff2) format('woff2');}
-
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
