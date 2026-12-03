@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- So a home entra aqui. As paginas /fios-aptos/ e /fios-aptos-autoridade/
+     sao noindex de proposito (trafego pago), entao nao devem ser declaradas. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://vanessamacieldermato.com.br/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>

@@ -5,6 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Dermatologista em Florianópolis | Dra. Vanessa Viríssimo Maciel</title>
   <meta name="description" content="Dermatologista em Florianópolis. Dra. Vanessa Viríssimo Maciel — rejuvenescimento facial, tratamento de flacidez, manchas e pele com tecnologias avançadas e atendimento humanizado." />
+  <link rel="canonical" href="https://vanessamacieldermato.com.br/" />
+
+  <!-- Compartilhamento (WhatsApp, Instagram, Facebook, LinkedIn) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Dra. Vanessa Viríssimo Maciel — Dermatologia" />
+  <meta property="og:url" content="https://vanessamacieldermato.com.br/" />
+  <meta property="og:title" content="Dermatologista em Florianópolis | Dra. Vanessa Viríssimo Maciel" />
+  <meta property="og:description" content="Dermatologia clínica, estética e cirúrgica em Florianópolis. Diagnóstico preciso, protocolo individualizado e resultado natural." />
+  <meta property="og:image" content="https://vanessamacieldermato.com.br/fotos/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Dra. Vanessa Viríssimo Maciel, dermatologista em Florianópolis" />
+  <meta name="twitter:card" content="summary_large_image" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -532,6 +547,130 @@
       .reveal { opacity: 1; transform: none; }
     }
   </style>
+
+  <!-- Dados estruturados. Physician e subtipo de LocalBusiness no schema.org,
+       entao herda a elegibilidade; o Google nao tem entrada medica propria.
+       aggregateRating/review nao entram de proposito: a documentacao do Google
+       so recomenda essas propriedades para sites que coletam avaliacoes SOBRE
+       OUTROS negocios, nao sobre si mesmos. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["Physician", "LocalBusiness"],
+        "@id": "https://vanessamacieldermato.com.br/#clinica",
+        "name": "Dra. Vanessa Viríssimo Maciel — Dermatologia",
+        "url": "https://vanessamacieldermato.com.br/",
+        "image": "https://vanessamacieldermato.com.br/fotos/og.jpg",
+        "telephone": "+5548996533290",
+        "medicalSpecialty": "Dermatology",
+        "areaServed": { "@type": "City", "name": "Florianópolis" },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rod. José Carlos Daux, Saco Grande",
+          "addressLocality": "Florianópolis",
+          "addressRegion": "SC",
+          "postalCode": "88032-005",
+          "addressCountry": "BR"
+        },
+        "sameAs": ["https://www.instagram.com/vanessa.macieldermato/"],
+        "employee": { "@id": "https://vanessamacieldermato.com.br/#vanessa" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://vanessamacieldermato.com.br/#vanessa",
+        "name": "Vanessa Viríssimo Maciel",
+        "honorificPrefix": "Dra.",
+        "jobTitle": "Médica Dermatologista",
+        "image": "https://vanessamacieldermato.com.br/fotos/bio.webp",
+        "url": "https://vanessamacieldermato.com.br/",
+        "worksFor": { "@id": "https://vanessamacieldermato.com.br/#clinica" },
+        "knowsAbout": [
+          "Dermatologia clínica",
+          "Dermatologia estética",
+          "Dermatologia cirúrgica",
+          "Fios Aptos",
+          "Toxina botulínica",
+          "Bioestimuladores de colágeno",
+          "Preenchimento com ácido hialurônico",
+          "Ultrassom microfocado"
+        ],
+        "identifier": [
+          { "@type": "PropertyValue", "name": "CRM/SC", "value": "23863" },
+          { "@type": "PropertyValue", "name": "RQE",    "value": "23318" }
+        ],
+        "alumniOf": [
+          { "@type": "CollegeOrUniversity", "name": "Universidade Federal de Santa Catarina" },
+          { "@type": "MedicalOrganization",  "name": "Hospital Universitário Polydoro Ernani de São Thiago (HU-UFSC)" }
+        ],
+        "memberOf": { "@type": "MedicalOrganization", "name": "Sociedade Brasileira de Dermatologia (SBD)" },
+        "hasCredential": [
+          {
+            "@type": "EducationalOccupationalCredential",
+            "credentialCategory": "degree",
+            "name": "Graduação em Medicina",
+            "educationalLevel": "Bacharelado",
+            "recognizedBy": { "@type": "CollegeOrUniversity", "name": "Universidade Federal de Santa Catarina" }
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            "credentialCategory": "Residência Médica",
+            "name": "Residência Médica em Dermatologia",
+            "recognizedBy": { "@type": "MedicalOrganization", "name": "Hospital Universitário Polydoro Ernani de São Thiago (HU-UFSC)" }
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            "credentialCategory": "Título de Especialista",
+            "name": "Membro Titular da Sociedade Brasileira de Dermatologia",
+            "recognizedBy": { "@type": "MedicalOrganization", "name": "Sociedade Brasileira de Dermatologia (SBD)" }
+          }
+        ],
+        "sameAs": ["https://www.instagram.com/vanessa.macieldermato/"]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://vanessamacieldermato.com.br/#site",
+        "url": "https://vanessamacieldermato.com.br/",
+        "name": "Dra. Vanessa Viríssimo Maciel — Dermatologia",
+        "inLanguage": "pt-BR",
+        "publisher": { "@id": "https://vanessamacieldermato.com.br/#clinica" }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://vanessamacieldermato.com.br/#faq",
+        "isPartOf": { "@id": "https://vanessamacieldermato.com.br/#site" },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Os procedimentos são seguros?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Sim. Todos os procedimentos são realizados pela Dra. Vanessa com formação especializada, em clínica equipada com tecnologias certificadas. Cada indicação é feita com base na avaliação individual de cada paciente." }
+          },
+          {
+            "@type": "Question",
+            "name": "Os resultados vão ficar naturais?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Sempre. O objetivo de cada protocolo é o resultado mais harmonioso, natural e personalizado possível — respeitando as características únicas de cada paciente." }
+          },
+          {
+            "@type": "Question",
+            "name": "Qual o tempo de recuperação?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Varia conforme o procedimento. A maioria dos tratamentos tem recuperação rápida, permitindo retorno às atividades cotidianas em pouco tempo. A Dra. Vanessa acompanha cada paciente durante todo o processo." }
+          },
+          {
+            "@type": "Question",
+            "name": "Quantas sessões são necessárias?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Depende do caso avaliado. Na consulta, a Dra. Vanessa analisa o histórico e as necessidades da sua pele e indica o protocolo mais adequado, com o número certo de sessões para o seu objetivo." }
+          },
+          {
+            "@type": "Question",
+            "name": "Tem opções de pagamento?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Sim, oferecemos condições de parcelamento. Fale com nossa equipe pelo WhatsApp para conhecer as opções disponíveis para o seu caso." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=3725674297727276&ev=PageView&noscript=1" /></noscript>
