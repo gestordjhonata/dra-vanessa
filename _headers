@@ -1,0 +1,31 @@
+# Reforco de noindex nas paginas de anuncio.
+# As LPs ja trazem <meta name="robots" content="noindex">, mas elas tambem sao
+# servidas pelos aliases /v1 e /v2 (rewrite 200 no _redirects). O cabecalho
+# cobre os dois caminhos e vale mesmo se alguem mexer no HTML sem querer.
+#
+# IMPORTANTE: nada aqui pode pegar "/" nem "/tratamentos/*" - essas precisam
+# ser indexaveis. Por isso os caminhos sao explicitos, sem curinga largo.
+
+/fios-aptos
+  X-Robots-Tag: noindex
+
+/fios-aptos/*
+  X-Robots-Tag: noindex
+
+/fios-aptos-autoridade
+  X-Robots-Tag: noindex
+
+/fios-aptos-autoridade/*
+  X-Robots-Tag: noindex
+
+/v1
+  X-Robots-Tag: noindex
+
+/v1/*
+  X-Robots-Tag: noindex
+
+/v2
+  X-Robots-Tag: noindex
+
+/v2/*
+  X-Robots-Tag: noindex
